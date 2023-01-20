@@ -1,2 +1,2 @@
-![](https://imgs.search.brave.com/VixBpThBnrMYlUyiVyp30xNbbAuyUd9WhPbr4a-kCHg/rs:fit:1200:840:1/g:ce/aHR0cHM6Ly9pbWFn/ZS5pc3UucHViLzE5/MDUyNzAzNDMzNS02/OGMwMmVkNmM0MTNl/ZjQ1ZGYwMzY5YzFk/M2VkYzdhMS9qcGcv/cGFnZV8xLmpwZw)
+![](https://imgs.search.brave.com/zqlPD3hx3aaBEVs6dlDNIs-ijq7M3T2aUx6BDOQ4Enw/rs:fit:1200:720:1/g:ce/aHR0cHM6Ly9taXJh/Y29tb3NlaGFjZS5j/b20vd3AtY29udGVu/dC91cGxvYWRzL21j/aC9pZF82NzQ1Lmpw/Zw)
 ![](https://imgs.search.brave.com/KkIB42UyOeXP9DoUAfo5Inc9iwyijZIK3dlFMAcxhxo/rs:fit:850:500:1/g:ce/aHR0cHM6Ly9lZmll/bXByZXNhLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOC8w/My9TaXN0ZW1hcy1k/ZS1JbmZvcm1hY2lv/bi1lbi1sYS1HZXJl/bmNpYS1FbXByZXNh/cmlhbC5qcGc)
