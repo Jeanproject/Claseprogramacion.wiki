@@ -1,1 +1,1 @@
-Sistemas operativos y Sistemas de información
+![](https://imgs.search.brave.com/YQSnZjD1-WVJC3VDsthK9Fsptg38Gi94XZXxg6mHgrc/rs:fit:960:720:1/g:ce/aHR0cHM6Ly9sb3Rv/bWVkaWEuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE4LzA5/L2ZjZWQ1OTUxNGRh/ZDI3YTljZWQ2MDdm/OGM1NDFiMzQ0Lmpw/Zw)
