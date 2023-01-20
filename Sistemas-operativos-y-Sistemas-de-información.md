@@ -1,6 +1,6 @@
-`**Hey que tal mi nombre es Jean!!!`**`
+`**Sistema Operativo!!`**`
 
-Y en esta pagina vas a aprender mucho sobre los sistemas operativos y de información 
+Un sistema operativo es un conjunto de programas que permiten administrar la memoria, el disco, los medios de almacenamiento de información y los diversos periféricos o recursos de nuestra computadora, como el teclado, el mouse, la impresora, la tarjeta de red, etc.
 
 
 
