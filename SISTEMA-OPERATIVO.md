@@ -25,3 +25,12 @@ Sin un sistema operativo el computador es inútil. No tendrías la plataforma qu
 * Permite interactuar con varios dispositivos.
 * Es progresivo, ya que existen constantemente nuevas versiones que se actualizan y adaptan a las necesidades del usuario.
 
+## **Ejemplos de sistemas operativos**
+
+* [Microsoft Windows](https://concepto.de/windows-2/). De los más populares que existen, inicialmente se trató de un conjunto de distribuciones o entornos operativos gráficos, cuyo rol era brindar a otros sistemas operativos más antiguos como el [MS-DOS](https://concepto.de/ms-dos/) una representación visual de soporte y de otras herramientas de software. Se publicó por primera vez en 1985 y desde entonces se ha actualizado a nuevas versiones.
+* MS-DOS. Se trata del Sistema Operativo de Disco de [MicroSoft](https://concepto.de/microsoft/) (siglas en inglés de MicroSoft Disk Operating System), uno de los sistemas operativos más comunes para computadoras personales IBM durante la década de 1980 y mediados de los 90. Contaba con una serie de comandos internos y externos mostrados en una pantalla oscura de manera secuencial.
+* UNIX. Este sistema operativo fue desarrollado en 1969 para ser portable, multitarea y multiusuario. Se trata realmente de una familia entera de SO similares, algunas de cuyas distribuciones se han ofrecido comercialmente y otros en formato libre, siempre a partir del núcleo llamado Linux.
+* MacOS. Es el sistema operativo de los computadores Macintosh de Apple, también conocido como OSX o Mac OSX. Basado en Unix y desarrollado y vendido en computadores Apple desde 2002, se trata de la competencia más acérrima del popular Windows.
+
+![](https://www.profesionalreview.com/wp-content/uploads/2016/11/que-es-linux01.jpg)
+
