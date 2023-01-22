@@ -13,3 +13,15 @@ Entre las tareas que realiza el sistema operativo, se ocupa de administrar la me
 Son importantes, porque te permiten interactuar y darle órdenes al computador. 
 Sin un sistema operativo el computador es inútil. No tendrías la plataforma que soporta los programas que te permiten hacer cartas, escuchar música, navegar por internet o [enviar un correo electrónico]
 
+
+## **Características de un sistema operativo**
+
+* Es el intermediario entre el usuario y el hardware.
+* Es necesario para el funcionamiento de todos los computadores, tabletas y teléfonos móviles.
+* Otorga seguridad y protege a los programas y archivos del ordenador.
+* Está diseñado para ser amigable con el usuario y fácil de usar.
+* Permite administrar de manera eficiente los recursos del ordenador.
+* La mayoría requiere del pago de una licencia para su uso.
+* Permite interactuar con varios dispositivos.
+* Es progresivo, ya que existen constantemente nuevas versiones que se actualizan y adaptan a las necesidades del usuario.
+
