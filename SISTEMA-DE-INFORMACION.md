@@ -5,7 +5,7 @@ Un sistema operativo es un conjunto de programas que permiten administrar la mem
 
 ![](https://imgs.search.brave.com/zqlPD3hx3aaBEVs6dlDNIs-ijq7M3T2aUx6BDOQ4Enw/rs:fit:1200:720:1/g:ce/aHR0cHM6Ly9taXJh/Y29tb3NlaGFjZS5j/b20vd3AtY29udGVu/dC91cGxvYWRzL21j/aC9pZF82NzQ1Lmpw/Zw)
 
-## `**Sistema de Informacion23567!!`**`
+## `**Sistema de Información!!`**`
 
 
 La primera cuestión a considerar en este tema es que los sistemas de información no se limitan al hardware o al software.
