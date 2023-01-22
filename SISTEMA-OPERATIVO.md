@@ -1,1 +1,0 @@
-`**__SISTEMA OPERATIVO__**`
