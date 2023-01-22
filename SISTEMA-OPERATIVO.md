@@ -32,4 +32,4 @@ Sin un sistema operativo el computador es inútil. No tendrías la plataforma qu
 * UNIX. Este sistema operativo fue desarrollado en 1969 para ser portable, multitarea y multiusuario. Se trata realmente de una familia entera de SO similares, algunas de cuyas distribuciones se han ofrecido comercialmente y otros en formato libre, siempre a partir del núcleo llamado Linux.
 * MacOS. Es el sistema operativo de los computadores Macintosh de Apple, también conocido como OSX o Mac OSX. Basado en Unix y desarrollado y vendido en computadores Apple desde 2002, se trata de la competencia más acérrima del popular Windows.
 
-![imagen](https://www.google.com/url?sa=i&url=https%3A%2F%2Fangelvicentin.org%2F2015%2F11%2F09%2Fsistemas-operativos-de-computadoras-personales%2F&psig=AOvVaw0hsmRZkFXfXOufU4bwCBH2&ust=1674513917290000&source=images&cd=vfe&ved=0CA0QjRxqFwoTCKCDj86g3PwCFQAAAAAdAAAAABAI)
+![ejemplos](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftusignificado.com%2Ftecnologia%2Fsistema-operativo&psig=AOvVaw0hsmRZkFXfXOufU4bwCBH2&ust=1674513917290000&source=images&cd=vfe&ved=0CA0QjRxqFwoTCKCDj86g3PwCFQAAAAAdAAAAABAR)
