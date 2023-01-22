@@ -1,4 +1,4 @@
-`**Sistema Operativo2345!!`**`
+## `**Sistema Operativo!!`**`
 
 Un sistema operativo es un conjunto de programas que permiten administrar la memoria, el disco, los medios de almacenamiento de información y los diversos periféricos o recursos de nuestra computadora, como el teclado, el mouse, la impresora, la tarjeta de red, etc.`
 
