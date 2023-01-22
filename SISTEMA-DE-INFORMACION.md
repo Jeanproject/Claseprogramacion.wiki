@@ -21,4 +21,4 @@ De hecho, el propósito de los sistemas de información es comprender y analizar
 
 
 
-![](https://imgs.search.brave.com/KkIB42UyOeXP9DoUAfo5Inc9iwyijZIK3dlFMAcxhxo/rs:fit:850:500:1/g:ce/aHR0cHM6Ly9lZmll/bXByZXNhLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOC8w/My9TaXN0ZW1hcy1k/ZS1JbmZvcm1hY2lv/bi1lbi1sYS1HZXJl/bmNpYS1FbXByZXNh/cmlhbC5qcGc
+![](https://imgs.search.brave.com/KkIB42UyOeXP9DoUAfo5Inc9iwyijZIK3dlFMAcxhxo/rs:fit:850:500:1/g:ce/aHR0cHM6Ly9lZmll/bXByZXNhLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOC8w/My9TaXN0ZW1hcy1k/ZS1JbmZvcm1hY2lv/bi1lbi1sYS1HZXJl/bmNpYS1FbXByZXNh/cmlhbC5qcGc)
